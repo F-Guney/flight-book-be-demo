@@ -1,0 +1,14 @@
+[project]
+name = "be"
+version = "0.1.0"
+description = "Aero Bound Venture API"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.116.1",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.2.0",
+    "pytest>=8.4.1",
+]
